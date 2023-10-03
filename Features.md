@@ -19,7 +19,7 @@ Main Features:
 
 Extra Features:
 * "Extra" features are utilities and gadgets for base and trap building, that do not directly interact with the paintball guns itself.
-* Autopearl Stasis Chamber: a simple automated ender pearl stasis chamber, activated with redstone, formed with eye of ender on glass, drop a ender pearl on to charge, or even hopper in. Note! Not all redstone signal sources can activate it directly as of 1.0.2 if your having issues use redstone dust, repeater, comparator, lever, or torch as the input.
+* Autopearl Stasis Chamber: a simple automated ender pearl stasis chamber, activated with redstone, formed with eye of ender on glass> Drop an ender pearl on top to charge, or even hopper in. Note! Not all redstone signal sources can activate it directly as of 1.0.2 if your having issues use redstone dust, repeater, comparator, lever, or torch as the input.
 
 
 
